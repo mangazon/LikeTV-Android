@@ -1,5 +1,5 @@
-# LIKE TV Universal
+# LikeTV
 
-[Descargar APK para Android](https://github.com/mangazon/like-tv-descargas/releases/latest/download/IPTV-Universal.apk)
+[Descargar LikeTV.apk](https://github.com/mangazon/LikeTV-Android/releases/latest/download/LikeTV.apk)
 
-Android 7 o posterior, ARM de 32 o 64 bits. En la lista de archivos de cada entrega, elige **IPTV-Universal.apk**. Conserva tu app anterior hasta comprobar el acceso y la reproducción en la nueva. Para actualizar, instala la nueva versión sobre la existente sin borrar datos.
+Para Android y Android TV desde Android 7 con procesador ARM de 32 o 64 bits. Si ya tienes LikeTV 1.0.0, instala la nueva versión encima sin borrar datos. Si utilizas otra edición, conserva la anterior hasta comprobar el acceso.
